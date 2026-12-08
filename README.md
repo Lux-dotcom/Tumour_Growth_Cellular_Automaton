@@ -209,7 +209,7 @@ Results compared using boxplots.
 
 ---
 
-## Step 8.2 – Effect of Initial Tumour Size
+### Step 8.2 – Effect of Initial Tumour Size
 
 ### Research Question
 
@@ -222,3 +222,56 @@ Different initial tumour cluster sizes are tested while keeping all other parame
 Results are compared using boxplots.
 
 ---
+
+### Step 8.3 – Effect of Simulated Tissue Size
+
+### Research Question
+
+Are the results affected by the size of the simulated tissue?
+
+### Methods
+
+Simulations are performed on tissues of different dimensions while maintaining comparable initial conditions.
+
+The final tumour fraction is measured and compared using boxplots.
+
+---
+
+### Step 8.4 – Effect of Initial Healthy Tissue Density
+
+### Research Question
+
+Does a denser healthy tissue resist tumour invasion more effectively?
+
+### Methods
+
+Different initial densities of healthy cells are tested while keeping all other model parameters unchanged.
+
+The resulting tumour fractions are compared using boxplots.
+
+---
+
+### Step 8.5 – Influence of Stochastic Fluctuations
+
+### Research Question
+
+To what extent do stochastic fluctuations affect the results?
+
+### Methods
+
+Multiple simulations are repeated under identical conditions.
+
+The distribution of the final tumour fraction is analysed through its mean, standard deviation and histogram representation.
+
+---
+
+## General Conclusion
+
+The project demonstrates that a cellular automaton can reproduce several important qualitative aspects of tumour growth, including proliferation, competition with healthy tissue and response to treatment.
+
+The comparison with a continuous logistic model shows that the average tumour dynamics can be described at both the microscopic and macroscopic scales. The introduction of therapy successfully generates different growth regimes, ranging from sustained tumour expansion to strong growth suppression.
+
+The robustness analysis reveals that the initial tumour size and the density of healthy tissue are the most influential factors affecting tumour development, whereas the tumour position has only a limited impact. Although stochastic fluctuations generate variability between individual simulations, the main qualitative conclusions remain unchanged.
+
+Despite its simplicity, the model captures a variety of biologically meaningful behaviours and provides insight into how complex population dynamics can emerge from local interactions between cells.
+***Future improvements could include more sophisticated treatment strategies, additional biological mechanisms and more realistic representations of tissue structure.***
